@@ -1,0 +1,39 @@
+[
+  {
+    "type": "hero",
+    "props": {
+      "title": "Welcome to Guardian AI",
+      "subtitle": "Intelligent insights, powered by AI",
+      "image": "/hero.jpg",
+      "cta": "Get Started"
+    }
+  },
+  {
+    "type": "features",
+    "props": {
+      "heading": "Why Choose Us",
+      "items": [
+        { "icon": "🔒", "title": "Secure", "description": "Enterprise-grade security" },
+        { "icon": "⚡", "title": "Fast", "description": "Sub-100ms response times" },
+        { "icon": "🧠", "title": "Smart", "description": "Powered by advanced AI" }
+      ]
+    }
+  },
+  {
+    "type": "pricing",
+    "props": {
+      "heading": "Simple Pricing",
+      "plans": [
+        { "name": "Starter", "price": 0, "features": ["5 searches/day", "Basic AI"] },
+        { "name": "Pro", "price": 49, "features": ["Unlimited searches", "Advanced AI", "Priority support"] },
+        { "name": "Enterprise", "price": 199, "features": ["Custom models", "SLA", "Dedicated support"] }
+      ]
+    }
+  },
+  {
+    "type": "slider",
+    "props": {
+      "slides": ["Slide 1", "Slide 2"]
+    }
+  }
+]
